@@ -1,0 +1,135 @@
+/* The switch remains a standard toggle button for keyboard and screen-reader users. */
+#winter-toggle {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  flex: none;
+  gap: .45rem;
+  min-height: 44px;
+  padding: .45rem .85rem;
+  border: 1px solid var(--c-line-2);
+  border-radius: 2rem;
+  background: transparent;
+  color: var(--c-text);
+  font: 600 .875rem/1.15 var(--font-text);
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+#winter-toggle:hover { border-color: var(--c-accent); }
+#winter-toggle[aria-pressed="true"] {
+  color: var(--c-on-accent);
+  background: var(--c-accent);
+  border-color: var(--c-accent);
+}
+.winter-flake {
+  font: 1.35rem/1 "Segoe UI Symbol", sans-serif;
+  color: #a8e6ff;
+}
+#winter-toggle[aria-pressed="true"] .winter-flake { color: inherit; transform: rotate(90deg); }
+
+html[data-winter="on"] {
+  --c-bg: #071a2a;
+  --c-bg-2: #10283b;
+  --c-text: #f1fbff;
+  --c-text-2: #bcdaea;
+  --c-accent: #9ff2dd;
+  --c-on-accent: #09283a;
+  --c-orbit-glow: rgb(71 224 226 / 24%);
+  --c-orbit-line: rgb(172 250 227 / 48%);
+  --c-hero-dark: rgb(3 15 34 / 90%);
+  --c-hero-mid: rgb(4 19 39 / 60%);
+}
+
+html[data-winter="on"] .hero-scene picture {
+  filter: grayscale(1) sepia(.8) hue-rotate(157deg) saturate(1.75) brightness(.87);
+}
+html[data-winter="on"] .hero[data-sky] { --sky-tint: transparent; }
+html[data-winter="on"] .hero-scene::after {
+  /* Keep the sky visible above the river while holding contrast behind the title. */
+  background:
+    linear-gradient(90deg, var(--c-hero-dark), var(--c-hero-mid) 42%, transparent 73%),
+    linear-gradient(0deg, var(--c-hero-dark), transparent 25%);
+}
+html[data-winter="on"] .hero-scene { background: #0c2340; }
+.winter-sky {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+  background:
+    linear-gradient(180deg, #041427 0%, #112943 24%, rgb(27 93 129 / 52%) 42%, transparent 55%),
+    linear-gradient(0deg, rgb(13 70 107 / 42%), rgb(36 122 173 / 18%) 45%, transparent 64%);
+}
+
+.winter-aurora, .winter-stars {
+  position: absolute;
+  top: 0;
+  height: 54%;
+  width: 100%;
+}
+.winter-aurora {
+  width: 120%;
+  left: -10%;
+  transform-origin: 75% 10%;
+  animation: winter-sway 15s ease-in-out infinite alternate;
+}
+.winter-stars { left: 0; }
+.winter-spark {
+  position: absolute;
+  color: #d2f8ff;
+  font: 1rem/1 serif;
+  animation: winter-glimmer 3.2s ease-in-out infinite alternate;
+  text-shadow: 0 0 9px #a2ffeb;
+}
+.winter-spark:nth-of-type(1) { left: 65%; top: 19%; }
+.winter-spark:nth-of-type(2) { left: 83%; top: 33%; animation-delay: -1.8s; font-size: .8rem; }
+.winter-spark:nth-of-type(3) { left: 93%; top: 12%; animation-delay: -2.3s; font-size: 1.2rem; }
+.winter-lights {
+  position: absolute;
+  inset: 0 0 auto;
+  width: 100%;
+  height: 46px;
+  pointer-events: none;
+  z-index: 1;
+}
+.winter-snow {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 9;
+  pointer-events: none;
+}
+@keyframes winter-sway {
+  from { transform: translate3d(-3%, 0, 0) skewX(-3deg) scaleY(.95); }
+  to { transform: translate3d(4%, 0, 0) skewX(4deg) scaleY(1.09); }
+}
+@keyframes winter-glimmer {
+  from { opacity: .38; transform: scale(.55); }
+  to { opacity: .98; transform: scale(1.1); }
+}
+html[data-motion="off"] :is(.winter-aurora, .winter-spark),
+.winter-sky.is-still :is(.winter-aurora, .winter-spark) {
+  animation-play-state: paused;
+}
+@media (max-width: 640px) {
+  #winter-toggle { gap: .3rem; padding-inline: .65rem; font-size: .8rem; }
+  html[data-winter="on"] .hero-scene::after {
+    background:
+      linear-gradient(90deg, rgb(3 16 32 / 72%), transparent 95%),
+      linear-gradient(0deg, var(--c-hero-dark), transparent 21%, var(--c-hero-mid) 46%, transparent 88%);
+  }
+  .winter-spark:nth-of-type(1) { left: 74%; top: 12%; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  html:not([data-motion="off"]) .winter-flake { transition: transform .55s ease; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .winter-aurora, .winter-spark { animation: none; }
+}
+@media print, (forced-colors: active) {
+  .winter-snow, .winter-sky, .winter-lights { display: none; }
+}
+
+

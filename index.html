@@ -3,145 +3,165 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Эвакуатор №1 в Хабаровске и крае · круглосуточный вызов</title>
-  <meta name="description" content="Эвакуатор №1 в Хабаровске и крае. Круглосуточная эвакуация легковых и грузовых авто, перевозка между городами и кран-манипулятор.">
+  <title>Эвакуатор в Хабаровске | Эвакуатор №1</title>
+  <meta name="description" content="Эвакуация автомобилей по Хабаровску и краю. Как вызвать машину и уточнить стоимость перевозки.">
   <meta name="robots" content="noindex, nofollow">
   <meta name="theme-color" content="#0e1a2b">
   <meta name="referrer" content="no-referrer">
+  <meta property="og:title" content="Эвакуатор в Хабаровске | Эвакуатор №1">
+  <meta property="og:description" content="Эвакуация автомобилей по Хабаровску и краю. Как вызвать машину и уточнить стоимость перевозки.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://etozhejohan.github.io/zakirov-site/assets/img/rescue.webp">
   <link rel="icon" href="assets/img/favicon.png" type="image/png">
   <link rel="preload" href="assets/fonts/unbounded-cyrillic-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="assets/css/base.css">
   <link rel="stylesheet" href="assets/css/site.css">
+  <link rel="stylesheet" href="assets/css/gallery.css">
+  <link rel="stylesheet" href="assets/css/motion.css">
+  <link rel="stylesheet" href="assets/css/winter.css">
+  <link rel="stylesheet" href="assets/css/road.css">
   <script src="assets/js/site.js" defer></script>
+  <script src="assets/js/gallery.js" defer></script>
+  <script src="assets/js/motion.js" defer></script>
+  <script src="assets/js/winter.js" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Перейти к содержимому</a>
   <header id="top" class="site-header">
     <div class="container header-inner">
-      <a class="brand" href="#top">
-        <span class="brand-mark" aria-hidden="true">АЗ</span>
-        <span class="brand-name">Эвакуатор №1</span>
-      </a>
+      <a class="brand" href="#top"><span class="brand-mark" aria-hidden="true">№1</span><span class="brand-name">Эвакуатор №1</span></a>
       <nav class="site-nav" aria-label="Разделы страницы">
         <a href="#services">Услуги</a>
         <a href="#process">Как вызвать</a>
+        <a href="#gallery">Фото и видео</a>
+        
         <a href="#contacts">Контакты</a>
       </nav>
-      <span class="demo-label"><span aria-hidden="true"></span>Демо сайта</span>
+      <div class="effects">
+        <button type="button" id="winter-toggle" aria-pressed="false" hidden><span aria-hidden="true" class="winter-flake">❄</span><span>Новый год</span></button>
+        <button type="button" id="motion-toggle" aria-label="Остановить анимацию" aria-pressed="false" hidden><span aria-hidden="true"></span></button>
+      </div>
     </div>
   </header>
-
   <main id="main" tabindex="-1">
     <section class="hero" aria-labelledby="hero-title" data-sky>
       <figure class="hero-scene">
         <picture>
-          <source media="(max-width: 640px)" srcset="assets/img/amur-mobile.webp">
-          <img src="assets/img/amur.webp" width="1536" height="1024" fetchpriority="high" alt="Рассвет над широкой рекой. Тёплый свет отражается в воде у дальнего берега.">
+          <source media="(max-width: 800px)" srcset="assets/img/rescue-mobile.webp">
+          <img src="assets/img/rescue.webp" width="1536" height="1024" fetchpriority="high" alt="Эвакуатор на дороге у реки на рассвете">
         </picture>
-        <figcaption class="hero-caption">Иллюстрация по мотивам Амура</figcaption>
+        <figcaption class="hero-caption">Художественная иллюстрация</figcaption>
       </figure>
       <div class="container hero-inner">
         <p class="hero-location"><span aria-hidden="true"></span>Хабаровск <time data-local-time hidden></time></p>
-        <h1 id="hero-title"><span>Эвакуатор</span><span class="hero-title-place">в Хабаровске</span></h1>
-        <p class="hero-tagline">Круглосуточная помощь после поломки или ДТП. Эвакуируем легковые и грузовые автомобили по городу и краю.</p>
+        <h1 id="hero-title"><span>Эвакуатор</span> <span class="hero-title-place">в Хабаровске</span></h1>
+        <p class="hero-tagline">Круглосуточная помощь после поломки или ДТП. Перевозка по городу и краю.</p>
         <div class="action-row hero-actions">
-          <a class="hero-action" href="tel:+79244021551">Вызвать эвакуатор</a>
-          <a class="hero-action secondary-action" href="https://t.me/artur_zakirov_khv">Написать в Telegram</a>
+          <a class="hero-action" href="tel:+79244021551">+7 (924) 402-15-51</a>
+          <a class="hero-action secondary-action" href="#contacts">Все контакты</a>
         </div>
       </div>
     </section>
-
-    <div class="river-type" aria-hidden="true">
-      <span>Восток</span><i></i><span>Амур</span><i></i><span>Восток</span><i></i><span>Амур</span>
-    </div>
-
+    <div class="river-type" aria-hidden="true"><span>Хабаровск</span><i></i><span>Эвакуатор №1</span><i></i><span>Круглосуточно</span><i></i></div>
+    
     <section class="section" id="services" aria-labelledby="services-title">
       <div class="container section-grid">
         <div class="section-intro">
           <h2 id="services-title">Что перевозим</h2>
-          <p>Доставляем транспорт в сервис, на стоянку или по указанному адресу. Стоимость зависит от маршрута, веса, габаритов и условий погрузки.</p>
+          <p>Условия погрузки и стоимость зависят от маршрута, веса машины и её состояния.</p>
+          <a class="text-action" href="https://2gis.ru/khabarovsk/firm/70000001017448159/tab/prices">Посмотреть цены в 2ГИС</a>
         </div>
-        <ul class="service-list" role="list">
-          <li><h3>Легковые автомобили</h3><p>Погрузка на платформу с лебёдкой после поломки или ДТП.</p></li>
-          <li><h3>Внедорожники и микроавтобусы</h3><p>Перевозим также лёгкие грузовики. При вызове назовите модель автомобиля.</p></li>
-          <li><h3>Грузовой транспорт</h3><p>Эвакуация грузовиков и коммерческого транспорта. Условия выезда уточняем по типу и массе машины.</p></li>
-          <li><h3>Кран-манипулятор</h3><p>Погрузка, разгрузка и перевозка грузов. Для расчёта сообщите вес, габариты и маршрут.</p></li>
-        </ul>
+        <ul class="service-list" role="list"><li><h3>Легковые автомобили</h3><p>После поломки или ДТП укажите, катится ли машина и можно ли повернуть руль.</p></li>
+<li><h3>Внедорожники и микроавтобусы</h3><p>При вызове назовите модель, примерную массу и высоту автомобиля.</p></li>
+<li><h3>Грузовой транспорт</h3><p>Сообщите массу машины с грузом и размеры. Уточните, какая техника подойдёт для погрузки.</p></li>
+<li><h3>Кран-манипулятор</h3><p>Для расчёта подготовьте габариты и вес груза, адреса погрузки и доставки.</p></li></ul>
       </div>
     </section>
-
+    
+    
     <section class="section process" id="process" aria-labelledby="process-title">
       <div class="container section-grid">
         <div class="section-intro">
           <h2 id="process-title">Как вызвать эвакуатор</h2>
-          <p>Звоните, если нужна срочная помощь. В Telegram удобно прислать геолокацию и фото.</p>
+          <p>Подготовьте три детали, чтобы диспетчер мог подобрать машину и рассчитать поездку.</p>
+          <a class="hero-action" href="tel:+79244021551">Позвонить в службу</a>
         </div>
-        <ol class="steps" role="list">
-          <li><span class="step-number" aria-hidden="true">01</span><div><h3>Сообщите местоположение</h3><p>Назовите адрес, ближайший ориентир или пришлите точку на карте.</p></div></li>
-          <li><span class="step-number" aria-hidden="true">02</span><div><h3>Опишите автомобиль</h3><p>Укажите марку, модель и причину вызова. Сообщите, если заблокированы колёса или затруднён подъезд.</p></div></li>
-          <li><span class="step-number" aria-hidden="true">03</span><div><h3>Уточните адрес доставки</h3><p>Скажите, куда везти автомобиль. При вызове уточним стоимость и время прибытия.</p></div></li>
-        </ol>
+        <ol class="steps" role="list"><li><span class="step-number" aria-hidden="true">01</span><div><h3>Где вы находитесь</h3><p>Назовите улицу и номер дома. На трассе укажите километр, направление движения и ближайший ориентир.</p></div></li>
+<li><span class="step-number" aria-hidden="true">02</span><div><h3>Что случилось с машиной</h3><p>Назовите марку и модель. Уточните, заблокированы ли колёса, работает ли рулевое управление и есть ли место для подъезда.</p></div></li>
+<li><span class="step-number" aria-hidden="true">03</span><div><h3>Куда отвезти автомобиль</h3><p>Назовите адрес доставки. Согласуйте стоимость погрузки и перевозки, уточните время прибытия.</p></div></li></ol>
       </div>
     </section>
-
+    
+    <section class="section gallery" id="gallery" aria-labelledby="gallery-title">
+    <div class="container">
+      <div class="gallery-intro">
+        <h2 id="gallery-title">Фото и видео</h2>
+        
+      </div>
+      <div class="gallery-grid gallery-grid--empty">
+        <div class="gallery-tile gallery-placeholder gallery-placeholder--photo">
+    <span class="gallery-cover" aria-hidden="true"></span>
+    <span class="gallery-label">Фотографии техники</span>
+    <span class="gallery-empty-note">Снимки пока не добавлены</span>
+  </div>
+        <div class="gallery-tile gallery-placeholder gallery-placeholder--video">
+    <span class="gallery-cover" aria-hidden="true"></span>
+    <span class="gallery-label">Видео с выездов</span>
+    <span class="gallery-empty-note">Ролики пока не добавлены</span>
+  </div>
+      </div>
+    </div>
+    
+  </section>
+    
     <section class="section concept" id="coverage" aria-labelledby="coverage-title">
       <div class="container concept-grid">
         <div class="concept-copy">
-          <h2 id="coverage-title">Куда выезжаем</h2>
-          <p>Хабаровск, Хабаровский район и выезды по краю. В том числе Тополево, Мирное, Восточное, Бычиха и Чёрная Речка. Междугороднюю перевозку согласуем по маршруту.</p>
-          <a class="text-action" href="https://2gis.ru/khabarovsk/firm/70000001017448159">Открыть карточку в 2ГИС</a>
+          <h2 id="coverage-title">Город и край</h2>
+          <p>Хабаровск и Хабаровский район. Возможность выезда за город и междугородний маршрут уточняйте при звонке.</p>
+          <a class="text-action" href="https://2gis.ru/khabarovsk/firm/70000001017448159">Открыть на карте в 2ГИС</a>
         </div>
-        <div class="monogram-art" aria-hidden="true"><div class="monogram-orbit"><span>АЗ</span></div></div>
+        <div class="monogram-art" aria-hidden="true"><div class="monogram-orbit"><span>№1</span></div></div>
       </div>
     </section>
-
+    
+    
+    
     <section class="section faq" id="faq" aria-labelledby="faq-title">
       <div class="container section-grid">
-        <div class="section-intro">
-          <h2 id="faq-title">Вопросы<br>и ответы</h2>
-        </div>
-        <div class="faq-list">
-          <details>
-            <summary>Можно вызвать ночью?<span aria-hidden="true"></span></summary>
-            <div class="faq-answer"><p>Да, служба принимает вызовы круглосуточно, в выходные и праздники.</p></div>
-          </details>
-          <details>
-            <summary>Сколько стоит вызов?<span aria-hidden="true"></span></summary>
-            <div class="faq-answer"><p>Цена зависит от расстояния, веса, габаритов и условий погрузки. Сообщите адрес и данные машины, чтобы уточнить расчёт.</p></div>
-          </details>
-          <details>
-            <summary>Куда можно доставить автомобиль?<span aria-hidden="true"></span></summary>
-            <div class="faq-answer"><p>В автосервис, на стоянку или по другому адресу. Если машина в другом городе, заранее сообщите маршрут и тип автомобиля.</p></div>
-          </details>
-        </div>
+        <div class="section-intro"><h2 id="faq-title">Вопросы и ответы</h2></div>
+        <div class="faq-list"><details><summary>Можно вызвать эвакуатор ночью?<span aria-hidden="true"></span></summary><div class="faq-answer"><p>Служба работает круглосуточно. Время подачи зависит от места вызова и доступности техники.</p></div></details>
+<details><summary>Как узнать стоимость перевозки?<span aria-hidden="true"></span></summary><div class="faq-answer"><p>Сообщите маршрут, модель и состояние автомобиля. Уточните, входят ли в сумму погрузка, выгрузка и ожидание.</p></div></details>
+<details><summary>Можно доставить машину прямо в сервис?<span aria-hidden="true"></span></summary><div class="faq-answer"><p>Да. Заранее уточните адрес въезда и договоритесь, кто примет автомобиль.</p></div></details></div>
       </div>
     </section>
-
+    
     <section class="section process" id="contacts" aria-labelledby="contacts-title">
       <div class="container section-grid">
         <div class="section-intro">
           <h2 id="contacts-title">Нужен эвакуатор?</h2>
-          <p>Сообщите, где вы находитесь, что случилось и куда нужно доставить автомобиль.</p>
+          <p>Для срочного вызова позвоните в службу. По общим вопросам можно написать на рабочую почту.</p>
           <div class="action-row contact-actions">
             <a class="hero-action" href="tel:+79244021551">Позвонить</a>
-            <a class="hero-action secondary-action" href="https://t.me/artur_zakirov_khv">Написать Артуру</a>
+            <a class="hero-action secondary-action" href="https://t.me/artur_zakirov_khv">Написать в Telegram</a>
           </div>
         </div>
         <address class="contact-details">
-          <p>Круглосуточно <span aria-hidden="true">·</span> Хабаровск</p>
+          <p>Круглосуточно</p>
           <a class="contact-phone" href="tel:+79244021551">+7 (924) 402-15-51</a>
           <a class="text-action" href="tel:+74212939301">+7 (4212) 93-93-01</a>
-          <p>Стоянка: Лунная улица, 4</p>
-          <a class="text-action" href="https://2gis.ru/khabarovsk/firm/70000001017448159/tab/reviews">Отзывы о службе в 2ГИС</a>
+          <a class="text-action" href="mailto:artur-zakirov@yandex.ru">artur-zakirov@yandex.ru</a>
+          <p>Хабаровск, Лунная улица, 4</p>
+          <a class="text-action" href="https://2gis.ru/khabarovsk/firm/70000001017448159">Карточка службы и отзывы в 2ГИС</a>
         </address>
       </div>
     </section>
   </main>
-
   <footer class="site-footer">
     <div class="container footer-inner">
-      <div class="brand"><span class="brand-mark" aria-hidden="true">АЗ</span><div><span class="brand-name">Эвакуатор №1</span><p>Демонстрационная версия сайта</p></div></div>
-      <a class="text-action" href="#top">К началу страницы <i class="arrow arrow-up" aria-hidden="true"></i></a>
+      <div class="brand"><span class="brand-mark" aria-hidden="true">№1</span><div><span class="brand-name">Эвакуатор №1</span><p>Презентационная версия</p></div></div>
+      <nav class="legal-links" aria-label="Правовая информация"><a href="privacy.html">Политика конфиденциальности</a><a href="privacy.html#requisites">Реквизиты</a></nav>
+      <a class="text-action" href="#top">Наверх <i class="arrow arrow-up" aria-hidden="true"></i></a>
     </div>
   </footer>
 </body>

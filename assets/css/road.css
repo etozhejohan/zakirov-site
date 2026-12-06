@@ -1,0 +1,90 @@
+/* The truck occupies the right side of the panorama. On phones it sits below the call button. */
+.effects, .legal-links { display: flex; align-items: center; gap: 10px; }
+.brand-mark { background: var(--c-accent); color: var(--c-on-accent); font-size: .85rem; }
+.site-nav { gap: clamp(12px, 2vw, 30px); }
+.header-inner { padding-block: 9px; }
+.hero { min-height: clamp(495px, 46vw, 760px); }
+.hero-inner { position: relative; z-index: 2; padding-block: 85px; }
+.hero h1 { font-size: clamp(2rem, 4.55vw, 5rem); line-height: 1.1; }
+.hero h1 .hero-title-place { font-size: .74em; }
+.hero-tagline { font-size: clamp(1rem, 1.4vw, 1.35rem); max-width: min(34vw, 36ch); }
+.hero-location { margin-bottom: 22px; }
+.hero-scene img { object-position: 64% 56%; }
+.hero-scene::after {
+  background: linear-gradient(90deg, rgb(4 14 28 / 94%), rgb(4 14 28 / 72%) 32%, transparent 60%),
+    linear-gradient(0deg, var(--c-hero-mid), transparent 24%), var(--sky-tint);
+}
+.hero-caption { font-size: .75rem; }
+.hero-actions { max-width: 42%; }
+.hero-actions a:first-child { font-size: 1.125rem; font-variant-numeric: tabular-nums; }
+.river-type { min-height: 0; padding-block: 20px; font-size: clamp(1.45rem, 3vw, 3.1rem); }
+.hero-scene .river-reflection { inset: 53% 63% 8% 5%; opacity: .24; }
+.section { padding-block: clamp(54px, 7.2vw, 110px); }
+.section h2 { font-size: clamp(1.55rem, 3.38vw, 3.5rem); }
+.section-intro > a { margin-top: 20px; }
+.service-list h3 { line-height: 1.28; }
+.service-list li { position: relative; padding-left: 21px; }
+.service-list li::before {
+  content: ""; position: absolute; left: 1px; top: calc(50% - 13px);
+  width: 4px; height: 26px; border-radius: 2px; background: var(--c-accent);
+}
+.monogram-art {
+  background: linear-gradient(90deg, rgb(5 18 35 / 64%), rgb(5 18 35 / 43%)),
+    url(../img/amur.webp) center 56% / cover;
+  border-radius: 15px;
+}
+.monogram-orbit { background: rgb(6 16 29 / 72%); }
+.legal-links { flex-wrap: wrap; gap: 4px 22px; font-size: .92rem; color: var(--c-text-2); }
+.legal-links a { display: inline-flex; align-items: center; min-height: 44px; text-underline-offset: .25em; }
+.legal-links a:hover { color: var(--c-accent); }
+.footer-inner { flex-wrap: wrap; }
+.contact-details .text-action { overflow-wrap: anywhere; max-width: 100%; }
+@media (max-width: 990px) {
+  .header-inner { display: grid; grid-template-columns: minmax(0,1fr) auto; gap: 7px; padding-bottom: 0; }
+  .site-nav { grid-column: 1 / -1; grid-row: 2; border-top: 1px solid var(--c-line); }
+  .hero-actions { max-width: 37%; }
+}
+@media (max-width: 800px) {
+  .hero { --photo-height: min(66vw, 440px); min-height: 0; align-items: start; background: var(--c-bg); }
+  .hero-inner { padding-block: 48px calc(var(--photo-height) + 3px); }
+  .hero-scene picture { inset: auto 0 0; height: var(--photo-height); overflow: clip; }
+  .hero-scene img { object-position: 50% 53%; }
+  .hero .hero-scene::after, html[data-winter="on"] .hero .hero-scene::after {
+    background: linear-gradient(0deg, rgb(3 15 29 / 43%), transparent 19%,
+      transparent calc(var(--photo-height) - 48px), var(--c-bg) var(--photo-height));
+  }
+  html[data-winter="on"] .hero .hero-scene::after {
+    background: linear-gradient(0deg, rgb(3 15 29 / 43%), transparent 19%,
+      transparent calc(var(--photo-height) - 45px), rgb(4 20 39 / 78%) var(--photo-height));
+  }
+  .hero .winter-sky {
+    height: calc(100% - var(--photo-height) + 54px);
+    mask-image: linear-gradient(black calc(100% - 60px), transparent);
+    -webkit-mask-image: linear-gradient(black calc(100% - 60px), transparent);
+  }
+  .hero h1 { font-size: clamp(1.9rem, 9.3vw, 4rem); }
+  .hero h1 .hero-title-place { font-size: .76em; }
+  .hero-tagline { max-width: 41ch; margin-top: 15px; }
+  .hero-actions { max-width: 100%; margin-top: 20px; display: flex; width: auto; }
+  .hero-actions a { min-height: 48px; padding: 10px 14px; }
+  .hero-actions a:first-child { font-size: 1rem; }
+  .hero-caption { bottom: 8px; font-size: .69rem; }
+  .hero-location { margin-bottom: 15px; }
+  .hero-scene .river-reflection { display: none; }
+  .section h2 { font-size: clamp(1.55rem, 6.3vw, 2.85rem); }
+}
+@media (max-width: 510px) {
+  .header-inner .brand { gap: 6px; font-size: .93rem; }
+  .header-inner .brand-mark { display: none; }
+  .site-nav { gap: 0 14px; font-size: .85rem; }
+  .effects { gap: 5px; }
+  #winter-toggle { padding-inline: 10px; }
+  .hero-actions { gap: 8px; }
+  .hero-actions .secondary-action { padding-inline: 8px; font-size: .9rem; }
+  .footer-inner { align-items: start; flex-direction: column; }
+  .legal-links { gap: 0 14px; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  html[data-motion] .hero-scene img { scale: 1.045; translate: 0 calc(var(--river-lift, 0%) * .45); }
+}
+

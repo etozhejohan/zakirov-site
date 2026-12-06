@@ -53,16 +53,7 @@
 
 .site-nav a:hover, .text-action:hover, .brand:hover { color: var(--c-accent); }
 
-.demo-label {
-  display: inline-flex;
-  align-items: center;
-  gap: 9px;
-  color: var(--c-text);
-  font-size: .875rem;
-  white-space: nowrap;
-}
-
-.demo-label span, .hero-location > span {
+.hero-location > span {
   width: 7px;
   height: 7px;
   flex: none;
@@ -468,4 +459,5 @@ details[open] summary span::after { display: none; }
   html { scroll-behavior: auto; }
   .hero-action { transition: none; }
 }
+
 
