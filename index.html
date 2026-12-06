@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Артур Закиров | Демонстрация сайта</title>
+  <meta name="description" content="Демонстрация персонального сайта «Восток начинается здесь».">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#0e1a2b">
+  <meta name="referrer" content="no-referrer">
+  <link rel="icon" href="assets/img/favicon.png" type="image/png">
+  <link rel="preload" href="assets/fonts/unbounded-cyrillic-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/site.css">
+  <script src="assets/js/site.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Перейти к содержимому</a>
+  <header id="top" class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top">
+        <span class="brand-mark" aria-hidden="true">АЗ</span>
+        <span class="brand-name">Артур Закиров</span>
+      </a>
+      <nav class="site-nav" aria-label="Разделы страницы">
+        <a href="#concept">Концепция</a>
+        <a href="#process">Этапы</a>
+        <a href="#faq">Вопросы</a>
+      </nav>
+      <span class="demo-label"><span aria-hidden="true"></span>Демо сайта</span>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <section class="hero" aria-labelledby="hero-title" data-sky>
+      <figure class="hero-scene">
+        <picture>
+          <source media="(max-width: 640px)" srcset="assets/img/amur-mobile.webp">
+          <img src="assets/img/amur.webp" width="1536" height="1024" fetchpriority="high" alt="Рассвет над широкой рекой. Тёплый свет отражается в воде у дальнего берега.">
+        </picture>
+        <figcaption class="hero-caption">Иллюстрация по мотивам Амура</figcaption>
+      </figure>
+      <div class="container hero-inner">
+        <p class="hero-location"><span aria-hidden="true"></span>Хабаровск <time data-local-time hidden></time></p>
+        <h1 id="hero-title"><span>Артур</span> <span>Закиров</span></h1>
+        <p class="hero-tagline">Восток начинается здесь</p>
+        <a class="hero-action" href="#concept">Посмотреть концепцию <i class="arrow arrow-down" aria-hidden="true"></i></a>
+      </div>
+    </section>
+
+    <div class="river-type" aria-hidden="true">
+      <span>Восток</span><i></i><span>Амур</span><i></i><span>Восток</span><i></i><span>Амур</span>
+    </div>
+
+    <section class="section concept" id="concept" aria-labelledby="concept-title">
+      <div class="container concept-grid">
+        <div class="concept-copy">
+          <h2 id="concept-title">Личный сайт<br>с характером</h2>
+          <p>Пейзаж Амура задаёт настроение первого экрана, а часы показывают время в Хабаровске. Дальше простой маршрут: знакомство, этапы работы и ответы на вопросы.</p>
+          <a class="text-action" href="#process">Смотреть этапы <i class="arrow arrow-down" aria-hidden="true"></i></a>
+        </div>
+        <div class="monogram-art" aria-hidden="true"><div class="monogram-orbit"><span>АЗ</span></div></div>
+      </div>
+    </section>
+
+    <section class="section process" id="process" aria-labelledby="process-title">
+      <div class="container section-grid">
+        <div class="section-intro">
+          <h2 id="process-title">Этапы работы</h2>
+          <p>Пример того, как на сайте можно описать путь от первого разговора до результата.</p>
+        </div>
+        <ol class="steps" role="list">
+          <li><span class="step-number">01</span><div><h3>Знакомство</h3><p>Обсудить задачу и понять, какой результат нужен.</p></div></li>
+          <li><span class="step-number">02</span><div><h3>План</h3><p>Уточнить объём работы и договориться о порядке действий.</p></div></li>
+          <li><span class="step-number">03</span><div><h3>Проверка результата</h3><p>Сверить итог с задачей и обсудить оставшиеся вопросы.</p></div></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section faq" id="faq" aria-labelledby="faq-title">
+      <div class="container section-grid">
+        <div class="section-intro">
+          <h2 id="faq-title">Вопросы<br>и ответы</h2>
+        </div>
+        <div class="faq-list">
+          <details>
+            <summary>Что можно посмотреть в демо?<span aria-hidden="true"></span></summary>
+            <div class="faq-answer"><p>Первый экран с иллюстрацией Амура, навигацию по разделам и пример того, как можно описать этапы работы.</p></div>
+          </details>
+          <details>
+            <summary>Какое время показывают часы?<span aria-hidden="true"></span></summary>
+            <div class="faq-answer"><p>Местное время Хабаровска, UTC+10. Часы обновляются по времени вашего устройства.</p></div>
+          </details>
+          <details>
+            <summary>Можно ли связаться через сайт?<span aria-hidden="true"></span></summary>
+            <div class="faq-answer"><p>Эта версия предназначена для просмотра. Рабочий адрес можно добавить после подтверждения.</p></div>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="brand"><span class="brand-mark" aria-hidden="true">АЗ</span><div><span class="brand-name">Артур Закиров</span><p>Демонстрационная версия сайта</p></div></div>
+      <a class="text-action" href="#top">К началу страницы <i class="arrow arrow-up" aria-hidden="true"></i></a>
+    </div>
+  </footer>
+</body>
+</html>
